@@ -154,10 +154,10 @@ class ChatListViewModel(
                 }
 
                 else -> {
-                    "${chatDate.year}-${chatDate.monthNumber.toString().padStart(
+                    "${chatDate.year}-${chatDate.month.toString().padStart(
                         2,
                         '0',
-                    )}-${chatDate.dayOfMonth.toString().padStart(2, '0')}"
+                    )}-${chatDate.day.toString().padStart(2, '0')}"
                 }
             }
         return ChatListEntry(id = id, title = title, timestamp = timestamp)
